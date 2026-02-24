@@ -1,0 +1,78 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Main Container */
+.container {
+    width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #aaa;
+}
+
+/* Radio Buttons */
+label {
+    display: block;
+    margin: 5px 0;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #555;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: blue;
+}
+
+/* Paragraph */
+p {
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Dashboard Info Box */
+.dashboard-info {
+    margin-bottom: 15px;
+    padding: 8px;
+    background-color: #eeeeee;
+}
